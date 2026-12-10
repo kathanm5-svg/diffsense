@@ -1,4 +1,6 @@
 # DiffSense — AI Claim & Code-Diff Verifier
+> **Live Demo:** https://diffsense-ten.vercel.app
+
 
 > Built for the **AI OpenBuild** Devpost Hackathon (`https://ai-openbuild.devpost.com/`).
 
